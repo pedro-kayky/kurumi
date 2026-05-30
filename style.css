@@ -1,0 +1,825 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Inter:wght@300;400;600&display=swap');
+
+/* Configuração geral do texto do site */
+body {
+    font-family: 'Inter', sans-serif;
+    color: #333333; /* Um cinza escuro elegante para os textos gerais */
+    background-color: #FAFAFA; /* Um fundo levemente off-white */
+}
+
+/* Estilo para títulos e frases românticas */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #4A1521; 
+    font-weight: 100;
+    letter-spacing: 0.5px;
+}
+p{
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #fdfdfd; 
+    font-weight: 100;
+    letter-spacing: 0.5px;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.5),
+      rgba(0,0,0,0.7)
+    ),
+    url("images/sunset.jpg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-attachment: fixed;
+
+}
+
+
+.hero,
+.counter-section,
+.gallery-section,
+.letter-section,
+.final-section {
+
+  position: relative;
+
+}
+
+.login-screen {
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.7)),
+    url(dewang-gupta-ESEnXckWlLY-unsplash.jpg);
+
+  background-size: cover;
+  background-position: center;
+}
+
+.login-box {
+  background: rgba(255, 165, 0, 0.08);
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  padding: 40px;
+
+  border-radius: 25px;
+
+  text-align: center;
+
+  width: 350px;
+
+  animation: fadeUp 1.5s ease;
+}
+
+.login-box h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #d1d1d1;
+  margin-bottom: 25px;
+}
+
+input {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  margin-bottom: 20px;
+
+  background: rgba(255,255,255,0.1);
+
+  color: white;
+
+  text-align: center;
+
+  font-size: 1rem;
+}
+
+button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #ff8c42;
+
+  color: white;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffb347;
+}
+
+#error-message {
+  margin-top: 15px;
+  color: #ff7b7b;
+}
+
+
+.hidden-section {
+
+  opacity: 0;
+
+  transform:
+    translateY(80px);
+
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+
+}
+
+
+
+.show-section {
+
+  opacity: 1;
+
+  transform:
+    translateY(0);
+
+}
+/* SITE */
+
+#main-content {
+  display: none;
+}
+
+
+
+/* HERO */
+
+.hero {
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 6rem;
+  margin-bottom: 20px;
+
+  animation: fadeUp 1.5s ease;
+}
+
+.hero p {
+  color: #d1d1d1;
+  font-size: 1.3rem;
+}
+
+
+
+/* CONTADOR */
+
+.counter-section {
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.counter-text {
+  color: #d1d1d1;
+  margin-bottom: 20px;
+
+  font-size: 1.2rem;
+}
+.love-section {
+
+  min-height: 80vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+}
+
+
+
+.love-section button {
+
+  margin-top: 20px;
+
+}
+
+
+
+#love-reason {
+
+  margin-top: 40px;
+
+  font-size: 1.8rem;
+
+  max-width: 700px;
+
+}
+.love-section button {
+
+  width: auto;
+
+  padding: 15px 35px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background: linear-gradient(
+    135deg,
+    #ff9f1c,
+    #ffbf69
+  );
+
+  color: white;
+
+  font-size: 1.1rem;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  box-shadow:
+    0 0 20px rgba(255,159,28,0.3);
+}
+.love-section button:hover {
+
+  transform:
+    translateY(-3px)
+    scale(1.05);
+
+  box-shadow:
+    0 0 35px rgba(255,159,28,0.5);
+
+}
+#counter {
+
+  font-size: 7rem;
+  font-weight: bold;
+
+  color: #ff9f1c;
+
+  padding:
+    30px 60px;
+
+  border-radius: 30px;
+
+  border:
+    1px solid rgba(255,255,255,0.1);
+
+  background:
+    rgba(255,255,255,0.05);
+
+  backdrop-filter: blur(10px);
+
+  box-shadow:
+    0 0 40px rgba(255,159,28,0.12);
+
+}
+
+
+
+
+
+
+/* CARD DA FOTO */
+
+.photo-card {
+
+  width: 320px;
+
+  background: white;
+
+  padding: 15px 15px 30px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 0 40px rgba(255,159,28,0.15);
+
+  transition:
+    transform 0.5s,
+    box-shadow 0.5s;
+
+  opacity: 0;
+
+  animation:
+    photoReveal 1.2s ease forwards;
+
+}
+
+
+
+/* ALINHAMENTO */
+
+.gallery {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 40px;
+
+}
+
+
+
+/* ROTAÇÃO */
+
+.photo-card:nth-child(1) {
+
+  rotate: -4deg;
+
+}
+
+.photo-card:nth-child(2) {
+
+  rotate: 3deg;
+
+}
+
+.photo-card:nth-child(3) {
+
+  rotate: -2deg;
+
+}
+
+
+
+/* FOTO */
+
+.photo-card img {
+
+  width: 100%;
+
+  height: 380px;
+
+  object-fit: cover;
+
+  border-radius: 15px;
+
+}
+
+
+
+/* TEXTO */
+
+.photo-card p {
+
+  margin-top: 18px;
+
+  color: #222;
+
+  font-size: 1rem;
+
+  text-align: center;
+
+}
+
+
+
+/* HOVER */
+
+.photo-card:hover {
+
+  transform:
+    scale(1.05);
+
+  box-shadow:
+    0 0 60px rgba(255,159,28,0.35);
+
+}
+
+
+
+/* ANIMAÇÃO */
+
+@keyframes photoReveal {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      translateY(80px)
+      scale(0.9);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+
+  }
+
+}
+
+
+
+.letter-section {
+
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+}
+
+
+
+.envelope-image {
+
+  width: 280px;
+
+  margin-top: 40px;
+
+  cursor: pointer;
+
+  transition: 0.5s;
+
+}
+
+
+
+.envelope-image:hover {
+
+  transform:
+    scale(1.05)
+    rotate(-2deg);
+
+}
+
+
+/* BACKGROUND NOVO */
+
+.main-background {
+
+ 
+
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.65),
+      rgba(0,0,0,0.75)
+    ),
+    url("WhatsApp\ Image\ 2026-05-27\ at\ 18.18.00.jpeg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-attachment: fixed;
+
+  transition: 1.5s;
+
+}
+
+
+
+
+
+
+
+
+/* MODAL CARTA */
+
+.letter-modal {
+
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.85);
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+
+  animation: fadeIn 0.5s ease;
+
+}
+
+.hidden {
+  display: none;
+}
+
+
+
+.letter-image {
+
+  width: 35%;
+
+  max-width: 500px;
+
+  border-radius: 20px;
+
+  animation: zoomIn 0.7s ease;
+
+}
+
+
+
+/* BOTÃO X */
+
+.close-button {
+
+  margin-top: 25px;
+
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+
+  border: none;
+
+  background: rgba(255,255,255,0.15);
+
+  color: white;
+
+  font-size: 1.5rem;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+
+
+.close-button:hover {
+
+  transform: scale(1.1);
+
+  background: rgba(255,255,255,0.25);
+
+}
+
+
+.open-letter-button {
+
+  width: auto;
+
+  padding: 15px 35px;
+
+  margin-top: 30px;
+
+}
+
+
+
+/* ANIMAÇÕES */
+
+@keyframes zoomIn {
+
+  from {
+
+    opacity: 0;
+
+    transform: scale(0.8);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: scale(1);
+
+  }
+
+}
+
+
+
+
+/* ANIMAÇÃO CARTA */
+
+@keyframes letterOpen {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      translateY(80px)
+      scale(0.8);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+
+  }
+
+}
+
+
+
+/* GALERIA MAIS ESTILIZADA */
+
+.gallery img:nth-child(1) {
+
+  transform: rotate(-5deg);
+
+}
+
+.gallery img:nth-child(2) {
+
+  transform: rotate(4deg);
+
+}
+
+.gallery img:nth-child(3) {
+
+  transform: rotate(-3deg);
+
+}
+
+
+
+/* FINAL */
+
+.final-section {
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.final-section h1 {
+  font-size: 5rem;
+  margin-bottom: 20px;
+}
+
+.final-section p {
+  color: #d1d1d1;
+}
+
+
+
+/* ITENS CAINDO */
+
+.falling-container {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  pointer-events: none;
+
+  overflow: hidden;
+
+  z-index: 999;
+}
+
+.falling-item {
+  position: absolute;
+
+  top: -50px;
+
+  animation: fall linear forwards;
+
+  opacity: 0.8;
+}
+
+.coelho {
+  filter: brightness(0) invert(1);
+}
+
+
+
+/* ANIMAÇÕES */
+
+@keyframes fall {
+
+  to {
+    transform:
+      translateY(110vh)
+      rotate(360deg);
+  }
+
+}
+
+@keyframes fadeUp {
+
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+
+/* RESPONSIVO */
+
+@media(max-width: 768px) {
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  #counter {
+    font-size: 4rem;
+  }
+
+  .final-section h1 {
+    font-size: 3rem;
+  }
+
+}
+

@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>for my love ❤️</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- EFEITOS -->
+  <div class="falling-container"></div>
+
+  <!-- LOGIN -->
+  <section class="login-screen">
+
+    <div class="login-box">
+
+      <h1>happy birthday mo 🍑</h1>
+
+      <p class="subtitle">
+        the most important day of the year
+      </p>
+
+      <input
+        type="text"
+        id="password"
+        placeholder="ur birthday"
+      >
+
+      <button onclick="checkPassword()">
+        Enter
+      </button>
+
+      <p id="error-message"></p>
+
+    </div>
+
+  </section>
+
+  
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <h1>
+        Happy Birthday ❤️
+      </h1>
+
+      <p>
+        thank you for making my life happier
+      </p>
+
+    </section>
+
+    <!-- CONTADOR -->
+    <section class="counter-section hidden-section">
+
+      <div class="counter-text">
+        <p>we've been together for</p>
+      </div>
+
+      <div id="counter"></div>
+
+    </section>
+
+    
+   
+
+<audio id="bg-music" loop>
+  <source src="John Michael Howell, JVKE, ZVC - A Thousand Years (Lyrics) - Finding Sounds.mp3" type="audio/mpeg">
+</audio>
+
+
+
+</div>
+
+<div class="gallery hidden-section">
+
+  <div class="photo-card">
+
+    <img src="a gente/1.jpeg">
+
+    <p>
+      i love talk with you  ❤️
+    </p>
+
+  </div>
+
+
+
+  <div class="photo-card">
+
+    <img src="a gente/2.jpeg">
+
+    <p>
+      one of my favorite days ❤️
+    </p>
+
+  </div>
+
+
+
+  <div class="photo-card">
+
+    <img src="a gente/3.jpeg">
+
+    <p>
+      you make everything better 🌸
+    </p>
+
+  </div>
+
+</div>
+
+
+<section class="love-section hidden-section ">
+
+  <p>
+    reasons i love you ❤️
+  </p>
+
+  <button 
+    onclick="showReason()">
+
+    click me
+
+  </button>
+
+  <p id="love-reason">
+
+    press the button ✨
+
+  </p>
+
+</section>
+
+
+<!-- CARTA -->
+
+<section class="letter-section hidden-section">
+
+  <p>a letter for you 💌</p>
+
+  <img
+    src="envelope.png"
+    class="envelope-image"
+    onclick="openLetter()"
+  >
+
+</section>
+
+
+
+
+
+<!-- MODAL DA CARTA -->
+
+<div class="letter-modal hidden" id="letter-modal">
+
+  <button
+    class="close-button"
+    onclick="closeLetter()">
+
+    ✕
+
+  </button>
+
+  <img
+    src="carta.png"
+    class="letter-image"
+  >
+
+</div>
+
+
+  </div>
+
+</section>
+
+
+      </div>
+
+    </section>
+
+    <!-- FINAL -->
+    <section class="final-section hidden-section">
+
+      <h1>We met by chance, but we were attracted by destiny </h1>
+
+      <p>
+         i love u and i always will 
+      </p>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
